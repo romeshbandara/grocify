@@ -1,10 +1,11 @@
 import { Image } from 'expo-image'
+import { Link } from 'expo-router';
 import { Text, View, StyleSheet, TextInput } from "react-native";
 
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text>Edit src/app/index.tsx to edit this screen.</Text>
+      <Text className='text-red-500 text-4xl bg-purple-500'>Edit src/app/index.tsx to edit this screen.</Text>
     </View>
   );
 }
